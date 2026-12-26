@@ -1,14 +1,14 @@
-# Privacy Policy for StreakBuild
+# Privacy Policy for WorkoutPlanner
 
 **Effective Date:** August 2, 2026
 
-Welcome to **StreakBuild**. Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application.
+Welcome to **WorkoutPlanner**. Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application.
 
 ---
 
 # 1. Information We Collect
 
-When you use StreakBuild, we may collect the following information:
+When you use WorkoutPlanner, we may collect the following information:
 
 ## Personal Information
 
@@ -78,7 +78,7 @@ Your information is protected using Firebase Security Rules so users can only ac
 
 # 5. Google AdMob
 
-StreakBuild displays advertisements using **Google AdMob**.
+WorkoutPlanner displays advertisements using **Google AdMob**.
 
 AdMob may collect information including:
 
@@ -130,7 +130,7 @@ We only share information with trusted service providers required to operate the
 
 # 9. Children's Privacy
 
-StreakBuild is not intended for children under the age of 13.
+WOrkoutPlanner is not intended for children under the age of 13.
 
 We do not knowingly collect personal information from children.
 
@@ -167,4 +167,4 @@ If you have any questions about this Privacy Policy, please contact us:
 
 ---
 
-Thank you for using **StreakBuild**.
+Thank you for using **WOrkoutplanner**.
